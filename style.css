@@ -1,0 +1,72 @@
+  * {
+        margin: 0;
+        padding: 0;
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    body {
+        background-color: #ffe6f0;
+        color: #4d004d;
+    }
+
+    header {
+        background-color: #ffb6c1;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 4px 4px ;
+    }
+
+    header h1 {
+        color: #99004d; 
+    }
+
+    nav a {
+        margin: 15px;
+        text-decoration: none;
+        color: #4d004d;
+    }
+
+    nav a:hover {
+        color: #ff69b4;
+    }
+
+    section {
+        padding: 20px ;
+        background-color: #fff0f5;
+        margin:  20px auto;
+        width: 80%;
+        border-radius: 12px;  
+    }
+
+    h2 {
+        color: #cc007a;
+    }
+
+    .Testimonies div {
+        background-color: #ffe0ec;
+        padding: 15px;
+        margin: 10px;
+        border-radius: 8px;
+    }
+    .button {
+        text-align: center;
+    }
+
+    .button button {
+        background-color: #ff69b4;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 25px;  
+    }
+
+    .button button:hover {
+        background-color: #e754a3;
+    }
+
+    footer {
+        background-color: #ffb6c1;
+        text-align: center;
+        padding: 0px;
+        margin: 0px;
+    }
